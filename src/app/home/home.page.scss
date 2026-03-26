@@ -1,0 +1,76 @@
+.page-content {
+  --background: #f5f1f7;
+}
+
+/* Container */
+.table-container {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Tabela */
+.custom-table {
+  width: 100%;
+  max-width: 900px;
+  border-collapse: collapse;
+  border-radius: 16px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #6a0dad, #b565b5);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Cabeçalho */
+.custom-table thead {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.custom-table th {
+  padding: 14px;
+  text-align: left;
+  color: white;
+  font-weight: 600;
+}
+
+/* Linhas */
+.custom-table td {
+  padding: 12px;
+  background: #ffffff;
+  color: #411541;
+  border-bottom: 1px solid #eee;
+}
+
+/* Hover */
+.custom-table tr:hover td {
+  background: #f3e6f5;
+}
+
+/* Título destacado */
+.titulo {
+  font-weight: 500;
+}
+
+/* Categorias */
+.categoria-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* Ações */
+.acoes {
+  display: flex;
+  gap: 5px;
+}
+
+/* Botões */
+ion-button {
+  --border-radius: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .custom-table {
+    font-size: 14px;
+  }
+}
