@@ -1,23 +1,58 @@
 <ion-content [fullscreen]="true" class="page-content">
 
-    <ion-row class="ion-justify-content-center">
-        <ion-col size="4">
-            <ion-card>
-                <ion-card-content>
-                  {{ this.veiculo.modelo }}
-                    <ion-input [(ngModel)]="this.veiculo.modelo" label="Modelo" labelPlacement="stacked"></ion-input>
-                    <ion-input [(ngModel)]="this.veiculo.marca" label="Marca" labelPlacement="stacked"></ion-input>
-                    <ion-input [(ngModel)]="this.veiculo.cor" label="Cor" labelPlacement="stacked"></ion-input>
-                    <ion-button color="secondary" fill="outline" (click)="this.adicionar()">Adicionar</ion-button>
-                </ion-card-content>
-            </ion-card>
-        </ion-col>
-        <ion-col size="4">
-          <ng-container *ngFor="let veiculo of this.concessionaria">
-            <ion-item>{{ veiculo.modelo }} - {{ veiculo.marca }} - {{ veiculo.cor }}</ion-item>
-            <!-- this.concessionaria.push({ ...this.veiculo }); -->
-          </ng-container>
-        </ion-col>
-    </ion-row>
+  <ion-grid>
+  <ion-row>
+    <ion-col size="6"><img src="https://images.pexels.com/photos/36978555/pexels-photo-36978555.jpeg" ></ion-col>
+    <ion-col size="6" class="form">
+
+
+        <ion-item class="forms">
+          <ion-label class="ion-text-center">
+            Criar Conta
+          </ion-label>
+        </ion-item>
+  
+      <ion-item class="forms">
+        <ion-input  placeholder="">Nome</ion-input>
+      </ion-item>
+      
+      <ion-item class="forms">
+        <ion-input  type="email" placeholder="">E-mail</ion-input>
+      </ion-item>
+      
+      <ion-item class="forms">
+        <ion-input  type="password" value="password">Senha</ion-input>
+      </ion-item>
+  
+      <ion-item class="forms">
+        <ion-input  type="password" value="password">Confirmar Senha</ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-button color="primary">Criar Conta</ion-button>
+      </ion-item>
+
+      <ion-item>
+        <p>Login com</p>
+      </ion-item>
+
+      <ion-item>
+        <ion-button color="primary">Facebook</ion-button>
+      </ion-item>
+
+      <ion-item>
+        <ion-button color="secondary">twitter</ion-button>
+      </ion-item>
+
+      <ion-item>
+        <ion-button color="danger">google</ion-button>
+      </ion-item>
+  
+      </ion-col>
+
+  </ion-row>
+</ion-grid>
+
+
 
 </ion-content>
