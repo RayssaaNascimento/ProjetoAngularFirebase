@@ -1,8 +1,58 @@
-.form{
-  background-color: white;
-  
+ion-content {
+  --background: #7dfa87;
 }
-.forms{
-  background-color: white;
-  color: rgb(247, 245, 245);
+ion-list,
+ion-item,
+input {
+
+  width: 90%;          
+  margin: 0 auto 15px;  
+  --background: #7dfa87;
+  background: #7dfa87;
+  color:black
+}
+.titulo {
+  display: block;
+  width: 100%;
+  text-align: center;
+  font-size: 56px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 40px;
+}
+ion-button {
+  width: 170px;
+  height: 42px;
+  --border-radius: 25px;
+  font-size: 16px;
+  display:block;
+  margin: 10px auto;
+}
+.log {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 20px;
+}
+ion-col:first-child img {
+  width: 85%;
+  height: 100vh;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+.cc {
+  margin-top: auto;
+  --background: rgb(22, 112, 4);
+}
+.tt {
+  --background: rgb(21, 98, 243);
+}
+.gg {
+  --background: red;
+}
+.img{
+  padding: 0;
+  object-fit: cover;
 }
